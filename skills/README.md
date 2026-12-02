@@ -56,6 +56,23 @@ spacing and colour tokens, and refuses cards, gradients, shadows and emoji.
 Use it after `case-study-page` has the words in place, or on any project
 write-up. Start it with "Use the clean-case-study skill."
 
+## product-page
+
+Takes you from a rough idea for a physical product to a finished product
+website, where one 3D object changes as you scroll and each stop explains one
+thing about it. It starts by helping you find and pressure-test the idea, then
+plans the story, picks a look that fits your object, builds the page, checks
+it on desktop and phone, and puts it on GitHub so you can deploy it.
+
+The design of the object is yours. The skill does not generate it. Bring a 3D
+model from Blender or CAD, clean front and back views, or sketches with
+dimensions. Your page also has to look different from the class example.
+
+This one has a `references` folder next to its `SKILL.md`, so copy the whole
+`product-page` folder, not just the one file. Start it with "Use the
+product-page skill. Help me come up with a product idea and build its
+website."
+
 ## github-pages
 
 Puts a project folder on GitHub and live at a `github.io` address, one step

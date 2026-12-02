@@ -630,6 +630,14 @@
     });
   })();
 
+  /* A link can open one week's folder directly: index.html?week=7
+     Only weeks that are already on the desktop will open. */
+  (function openFromLink() {
+    var w = parseInt(new URLSearchParams(location.search).get("week"), 10);
+    if (!w || !DESK.some(function (d) { return d.id === "wk" + w; })) return;
+    setTimeout(function () { openFolder(w); }, 500);
+  })();
+
   $("#desktop").addEventListener("pointerdown", function (ev) {
     if (ev.target.closest(".icon")) return;
     $("#icons").querySelectorAll(".icon").forEach(function (x) {

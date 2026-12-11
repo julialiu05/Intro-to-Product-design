@@ -5431,6 +5431,9 @@ const COURSE = {
        - Dan Shilov, "Land Your Dream Design Job", Holloway, 2023, the
          Whiteboard Challenge section: 30 to 60 minutes, how to split
          the time, common mistakes.
+       - 2026 context: NN/g "State of UX 2026" (Jan 2026), Andrew
+         Hogan at Figma, "Why demand for designers is on the rise" (Feb
+         2026), and Design Better, "The Design Report 2026".
        The recruiting calendar slide is a rough pattern from this year's
        and past postings, not a rule. Julia: correct it from your own
        experience, and add your own story wherever it fits.
@@ -5443,6 +5446,7 @@ const COURSE = {
       summary: "",
       agenda: [
         "What you leave this class with",
+        "Recruiting in 2026",
         "How recruiting works",
         "The portfolio site",
         "What goes in it",
@@ -5473,6 +5477,28 @@ const COURSE = {
           kind: "Post",
           url: "https://www.nngroup.com/articles/ux-hiring-insights/",
           note: "Hang Xu, a designer who became a recruiter, on who reads your application first and what applicant tracking systems really do.",
+        },
+        {
+          title: "State of UX 2026: Design Deeper to Differentiate",
+          author: "Kate Moran, Raluca Budiu and Sarah Gibbons, Nielsen Norman Group",
+          kind: "Post",
+          url: "https://www.nngroup.com/articles/state-of-ux-2026/",
+          note: "The honest picture of this year: entry-level roles are scarce, and what counts now is breadth and judgment.",
+        },
+        {
+          title: "Why demand for designers is on the rise",
+          author: "Andrew Hogan, Figma",
+          kind: "Post",
+          url: "https://www.figma.com/blog/why-demand-for-designers-is-on-the-rise/",
+          note: "What design hiring managers told Figma in 2026: more senior hiring than junior, AI tools expected, and core design skills still first.",
+        },
+        {
+          title: "The Design Report 2026",
+          author: "Design Better",
+          kind: "Post",
+          optional: true,
+          url: "https://designbetter.com/design-report",
+          note: "Optional. A survey of working designers this year: the tools they use, how many now build with AI, and how the job search is going.",
         },
         {
           title: "Whiteboard Challenge, from Land Your Dream Design Job",
@@ -5517,6 +5543,9 @@ const COURSE = {
             "- A first screen that says who you are and what you want, in one sentence.",
             "- Two or three projects, each one click away.",
             "- Each project is a case study, in the shape from Week 6.",
+            "- Each project says how you used AI: the tools, what it made, and which",
+            "  decisions were yours.",
+            "- At least one thing that works, such as a prototype someone can click.",
             "- An About page with a photo or something personal, and a way to reach you.",
             "- A link to your resume as a PDF.",
             "- It works on a phone.",
@@ -5553,6 +5582,8 @@ const COURSE = {
             "- Present it out loud with a timer, once to a friend who does not design.",
             "- Practise a whiteboard challenge with a friend, with a timer.",
             "- Pick one app you use every day and practise critiquing it out loud.",
+            "- Ask which AI tools are allowed in a take-home or a live exercise.",
+            "- Be ready to answer: how did you use AI on this project?",
             "- Three stories ready: a disagreement, a mistake, and something you are",
             "  proud of.",
             "",
@@ -5576,6 +5607,7 @@ const COURSE = {
           heading: "Today",
           points: [
             "What you leave this class with",
+            "Recruiting in 2026",
             "How recruiting works",
             "The portfolio site",
             "What goes in it",
@@ -5599,8 +5631,84 @@ const COURSE = {
           text: "In September you had no portfolio. Now you have the start of one.",
         },
 
-        /* ========== 02 HOW RECRUITING WORKS ========== */
-        { layout: "section", text: "How recruiting works", num: "02" },
+        /* ========== 02 RECRUITING IN 2026 ========== */
+        /* Sources, wording kept where quoted:
+           - NN/g, "State of UX 2026: Design Deeper to Differentiate",
+             Jan 16 2026.
+           - Andrew Hogan, Figma, "Why demand for designers is on the
+             rise", Feb 10 2026, from Figma's survey of design hiring
+             managers. Sample size is in the full report, not the post.
+           - Design Better, "The Design Report 2026": tools (n=591), and
+             the share of designers directing AI agents that write code.
+           The "What changed" slide is a summary, not a quote. */
+        { layout: "section", text: "Recruiting in 2026", num: "02" },
+        {
+          layout: "statement",
+          text: "It is a hard year to start.",
+          sub: "Nielsen Norman Group, State of UX 2026: entry-level positions “remain scarce and highly competitive”",
+        },
+        {
+          layout: "two",
+          heading: "What hiring managers told Figma",
+          left: { label: "Senior", body: "56% say there is increasing demand for senior design hires." },
+          right: { label: "Junior", body: "25% are hiring for more junior roles." },
+        },
+        {
+          layout: "statement",
+          text: "But companies still need designers.",
+          sub: "82% of design leaders say their need for designers has increased or stayed steady. Figma, February 2026.",
+        },
+        {
+          layout: "points",
+          heading: "What they ask for now",
+          points: [
+            "73% see an increasing need for candidates to be proficient in AI tools.",
+            "79% say the same of designing AI products.",
+            "“Core design skills are more important than ever.”",
+            "“taste and intuition take an increasingly important role in hiring”",
+            "Andrew Hogan, Figma, from a survey of design hiring managers.",
+          ],
+        },
+        {
+          layout: "two",
+          heading: "What changed",
+          left: { label: "A few years ago", body: "Polished screens showed skill.\nA working prototype took weeks.\nDesigners handed off to engineers." },
+          right: { label: "2026", body: "AI makes polished screens in minutes.\nA working prototype takes a day.\nMany designers build." },
+        },
+        {
+          layout: "statement",
+          text: "37% of designers now direct AI agents that write code.",
+          sub: "14% ship production code. The Design Report 2026, Design Better.",
+        },
+        {
+          layout: "quote",
+          quote: "If you’re just slapping together components from a design system, you’re already replaceable by AI.",
+          attribution: "Nielsen Norman Group, State of UX 2026",
+        },
+        {
+          layout: "statement",
+          text: "Screens alone no longer show what you can do.",
+          sub: "NN/g: roles “will increasingly demand breadth and judgment, not just artifacts”",
+        },
+        {
+          layout: "points",
+          heading: "What this means for your portfolio",
+          points: [
+            "Show judgment: why this version, and not the other three.",
+            "Show something that works, not only pictures of it.",
+            "Say how you used AI, and which decisions were yours.",
+            "Be a generalist: research, design, and build a little.",
+            "Look at small companies too.",
+          ],
+        },
+        {
+          layout: "quote",
+          quote: "If you’re looking, keep making real work and keep it visible.",
+          attribution: "The Design Report 2026, Design Better",
+        },
+
+        /* ========== 03 HOW RECRUITING WORKS ========== */
+        { layout: "section", text: "How recruiting works", num: "03" },
         {
           layout: "points",
           heading: "The steps",
@@ -5651,8 +5759,8 @@ const COURSE = {
           sub: "The first real project is the hardest one to get.",
         },
 
-        /* ========== 03 THE PORTFOLIO SITE ========== */
-        { layout: "section", text: "The portfolio site", num: "03" },
+        /* ========== 04 THE PORTFOLIO SITE ========== */
+        { layout: "section", text: "The portfolio site", num: "04" },
         {
           layout: "statement",
           text: "Week 6 was one case study. The portfolio is the site that holds them.",
@@ -5719,8 +5827,8 @@ const COURSE = {
           sub: "But the case studies get you the interview. Write them first.",
         },
 
-        /* ========== 04 WHAT GOES IN IT ========== */
-        { layout: "section", text: "What goes in it", num: "04" },
+        /* ========== 05 WHAT GOES IN IT ========== */
+        { layout: "section", text: "What goes in it", num: "05" },
         {
           layout: "points",
           heading: "From this class",
@@ -5741,6 +5849,18 @@ const COURSE = {
             "A class project, with more research added.",
           ],
         },
+        /* The last point is the course's Using AI policy, from the Read
+           Me. */
+        {
+          layout: "points",
+          heading: "Show how you used AI",
+          points: [
+            "Name the tools.",
+            "Say what AI made, and what you changed.",
+            "Say which decisions were yours, and why.",
+            "“A prototype generated in one prompt with no account of the decisions inside it is not an assignment, it is a screenshot.”",
+          ],
+        },
         /* Rachel Krause, NN/g. */
         {
           layout: "quote",
@@ -5752,14 +5872,15 @@ const COURSE = {
           heading: "Leave out",
           points: [
             "Anything you can't explain the reasons for.",
+            "Screens with no reasons. AI can make those.",
             "Old work that is weaker than your new work.",
             "A list of every tool you have opened.",
             "Skill bars and percentages.",
           ],
         },
 
-        /* ========== 05 RESUME AND APPLYING ========== */
-        { layout: "section", text: "Resume and applying", num: "05" },
+        /* ========== 06 RESUME AND APPLYING ========== */
+        { layout: "section", text: "Resume and applying", num: "06" },
         {
           layout: "points",
           heading: "The resume",
@@ -5795,8 +5916,8 @@ const COURSE = {
           ],
         },
 
-        /* ========== 06 INTERVIEWS ========== */
-        { layout: "section", text: "Interviews", num: "06" },
+        /* ========== 07 INTERVIEWS ========== */
+        { layout: "section", text: "Interviews", num: "07" },
         {
           layout: "columns",
           heading: "Four kinds",
@@ -5807,12 +5928,26 @@ const COURSE = {
             { label: "Conversation", body: "How you work with people.", list: ["Stories from your projects"] },
           ],
         },
+        /* Take-homes: Hang Xu in Megan Chan's NN/g article, Jan 2026.
+           The AI round comes from career guides and job boards in 2026,
+           not from a strong source, and it varies by company: Julia,
+           check against what you have seen. */
+        {
+          layout: "points",
+          heading: "New in 2026",
+          points: [
+            "Take-home exercises are back. Hang Xu: they “disappeared overnight” in 2021 and 2022, and returned as hiring slowed.",
+            "Some companies ask you to prototype with AI during the interview.",
+            "Expect the question: how did you use AI on this project?",
+            "Ask the recruiter which tools are allowed.",
+          ],
+        },
         {
           layout: "statement",
           text: "We'll start with the one you can prepare for the most.",
         },
 
-        /* ========== 07 THE INTERVIEW PRESENTATION ========== */
+        /* ========== 08 THE INTERVIEW PRESENTATION ========== */
         /* Cornell Career Network, "Design Interviews | Portfolio Review":
            outline your structure first, the project presentation flow,
            and the tips. Wording is theirs where quoted. Julia's framing:
@@ -5820,7 +5955,7 @@ const COURSE = {
            some cases present it as slides. The time split, the advice on
            presenting from the site and the slide advice are general
            practice, not from a source. */
-        { layout: "section", text: "The interview presentation", num: "07" },
+        { layout: "section", text: "The interview presentation", num: "08" },
         {
           layout: "statement",
           text: "You present your portfolio to your interviewer, live.",
@@ -5946,8 +6081,8 @@ const COURSE = {
           ],
         },
 
-        /* ========== 08 THE OTHER INTERVIEWS ========== */
-        { layout: "section", text: "The other interviews", num: "08" },
+        /* ========== 09 THE OTHER INTERVIEWS ========== */
+        { layout: "section", text: "The other interviews", num: "09" },
         /* Cornell's general process for the whiteboard challenge. */
         {
           layout: "points",
@@ -5999,8 +6134,8 @@ const COURSE = {
           sub: "Critique, presenting to a client, working in a team, changing your mind after a test.",
         },
 
-        /* ========== 07 START TONIGHT ========== */
-        { layout: "section", text: "Start tonight", num: "09" },
+        /* ========== 08 START TONIGHT ========== */
+        { layout: "section", text: "Start tonight", num: "10" },
         {
           layout: "exercise",
           heading: "On your own",

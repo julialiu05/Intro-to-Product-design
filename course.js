@@ -5447,8 +5447,8 @@ const COURSE = {
       agenda: [
         "Recruiting in 2026",
         "How recruiting works",
-        "The portfolio",
-        "Resume and applying",
+        "Your portfolio",
+        "Applying",
         "Interviews",
         "Presenting your work",
       ],
@@ -5597,229 +5597,84 @@ const COURSE = {
           ],
         },
       ],
-      /* Short on purpose: Julia asked for a tight deck, plain wording,
-         no contrast pairs. Sources are in the comment above the week. */
+      /* Broad on purpose: Julia asked for a short deck of topics she can
+         talk from, plain wording, no contrast pairs. The detail and the
+         numbers are in the readings, the checklist Read Me, and the
+         sources listed above the week. The 3-second scan is her figure.
+         "You present your portfolio, sometimes as slides" is her framing.
+         The order of one project follows Cornell Career Network. */
       slides: [
         { layout: "title" },
-
-        /* ========== 01 RECRUITING IN 2026 ========== */
-        /* Figma: Andrew Hogan, "Why demand for designers is on the rise",
-           Feb 2026, a survey of design hiring managers. Design Better,
-           "The Design Report 2026". */
-        { layout: "section", text: "Recruiting in 2026", num: "01" },
-        {
-          layout: "statement",
-          text: "Companies still need designers.",
-          sub: "82% of design leaders say their need has increased or stayed steady. Figma, 2026.",
-        },
         {
           layout: "points",
-          heading: "What hiring managers ask for",
+          heading: "Recruiting in 2026",
           points: [
-            "73% see a growing need for AI tool skills.",
-            "79% say the same of designing AI products.",
-            "“Core design skills are more important than ever.”",
-            "Figma, 2026.",
+            "Companies still need designers.",
+            "AI skills are expected.",
+            "Core design skills still come first.",
           ],
         },
         {
           layout: "points",
-          heading: "For your portfolio",
+          heading: "How recruiting works",
           points: [
-            "Explain your choices.",
-            "Include something that works.",
-            "Say how you used AI.",
+            "Apply",
+            "Portfolio",
+            "Recruiter call",
+            "Interviews",
+            "Offer",
           ],
         },
-
-        /* ========== 02 HOW RECRUITING WORKS ========== */
-        { layout: "section", text: "How recruiting works", num: "02" },
         {
           layout: "points",
-          heading: "The steps",
+          heading: "Your portfolio",
           points: [
-            "You apply.",
-            "Someone looks at your portfolio.",
-            "Recruiter call.",
-            "Portfolio review.",
-            "Design exercise.",
-            "Team conversations.",
-            "Offer.",
-          ],
-        },
-        {
-          layout: "columns",
-          heading: "Where the roles are",
-          items: [
-            { label: "Large companies", list: ["Opens early", "Several interview rounds"] },
-            { label: "Startups", list: ["Hires late", "Often found through people"] },
-            { label: "Agencies and studios", list: ["Client work", "Many short projects"] },
-            { label: "On campus", list: ["Clubs, labs, student startups"] },
-          ],
-        },
-
-        /* ========== 03 THE PORTFOLIO ========== */
-        { layout: "section", text: "The portfolio", num: "03" },
-        {
-          layout: "points",
-          heading: "Four parts",
-          points: [
-            "Home",
             "Two or three case studies",
-            "About",
+            "About you",
             "Resume",
+            "How you used AI",
           ],
         },
-        /* The 3-second scan is Julia's figure, from her own experience. */
         {
           layout: "statement",
           text: "The 3-second scan.",
-          sub: "Someone decides in about three seconds whether to keep looking.",
-        },
-        {
-          layout: "points",
-          heading: "In 3 seconds, they should know",
-          points: [
-            "Who you are.",
-            "What you are looking for.",
-            "That the work is good.",
-          ],
-        },
-        {
-          layout: "points",
-          heading: "From this class",
-          points: [
-            "Project 1: move your case study to your own site.",
-            "Say which parts were yours.",
-            "Project 2: you signed an NDA. Ask Julia what you can show.",
-          ],
-        },
-        {
-          layout: "points",
-          heading: "Show how you used AI",
-          points: [
-            "Name the tools.",
-            "Say what AI made, and what you changed.",
-            "Say which decisions were yours.",
-          ],
-        },
-
-        /* ========== 04 RESUME AND APPLYING ========== */
-        { layout: "section", text: "Resume and applying", num: "04" },
-        /* Text editor: Hang Xu, in Megan Chan's NN/g article. */
-        {
-          layout: "points",
-          heading: "The resume",
-          points: [
-            "One page.",
-            "Portfolio link at the top.",
-            "What you did, and what came of it.",
-            "Written in a text editor like Google Docs.",
-          ],
+          sub: "Who you are, what you are looking for, and that the work is good.",
         },
         {
           layout: "points",
           heading: "Applying",
           points: [
-            "Keep a list.",
-            "Ask for referrals.",
-            "Talk to designers a year or two ahead of you.",
-            "No reply is common. Keep applying.",
+            "Where to look",
+            "When to apply",
+            "Referrals",
           ],
         },
-
-        /* ========== 05 INTERVIEWS ========== */
-        { layout: "section", text: "Interviews", num: "05" },
         {
           layout: "columns",
-          heading: "Four kinds",
+          heading: "Interviews",
           items: [
-            { label: "Portfolio review", body: "You present your work." },
-            { label: "Whiteboard challenge", body: "You solve a new problem, live." },
-            { label: "App critique", body: "You talk through an app you know." },
-            { label: "Conversation", body: "How you work with people." },
+            { label: "Portfolio review" },
+            { label: "Whiteboard challenge" },
+            { label: "App critique" },
+            { label: "Conversation" },
           ],
         },
-        /* Take-homes: Hang Xu, NN/g, Jan 2026. The AI round is from
-           career guides, not a strong source: Julia, check it. */
-        {
-          layout: "points",
-          heading: "New in 2026",
-          points: [
-            "Take-home exercises are back.",
-            "Some companies ask you to prototype with AI.",
-            "Ask which tools are allowed.",
-          ],
-        },
-
-        /* Cornell Career Network, "Design Interviews - Whiteboard
-           Challenge". */
-        {
-          layout: "points",
-          heading: "Whiteboard challenge",
-          points: [
-            "They give you a problem.",
-            "You ask questions.",
-            "You sketch.",
-            "You present one solution.",
-          ],
-        },
-        {
-          layout: "points",
-          heading: "App critique",
-          points: [
-            "Who is it for?",
-            "Walk through one task.",
-            "What works?",
-            "What would you change?",
-          ],
-        },
-
-        /* ========== 06 PRESENTING YOUR WORK ========== */
-        /* Julia's framing: you present your portfolio itself, and in
-           some cases slides. Order and questions from Cornell Career
-           Network, "Design Interviews | Portfolio Review". */
-        { layout: "section", text: "Presenting your work", num: "06" },
         {
           layout: "statement",
           text: "You present your portfolio to your interviewer.",
-          sub: "Sometimes as slides. Ask which.",
+          sub: "Sometimes as slides.",
         },
         {
           layout: "points",
           heading: "One project, in order",
           points: [
-            "The problem.",
-            "Your role.",
-            "Your decisions.",
-            "What went wrong.",
-            "What you made.",
-            "What you would do differently.",
+            "The problem",
+            "Your role",
+            "Your decisions",
+            "What went wrong",
+            "What you made",
           ],
         },
-        {
-          layout: "points",
-          heading: "Presenting from your portfolio",
-          points: [
-            "Open it before the call.",
-            "Scroll slowly.",
-            "Use your own words.",
-            "Leave a third of the time for questions.",
-          ],
-        },
-        {
-          layout: "points",
-          heading: "Be ready to answer",
-          points: [
-            "Why this problem?",
-            "How did you validate your decisions?",
-            "What did your teammates rely on you for?",
-            "What would you do differently?",
-          ],
-        },
-
-        /* ========== 07 START TONIGHT ========== */
-        { layout: "section", text: "Start tonight", num: "07" },
         {
           layout: "exercise",
           heading: "In pairs",
@@ -5827,17 +5682,9 @@ const COURSE = {
           time: "10 min",
         },
         {
-          layout: "points",
-          heading: "Over break",
-          points: [
-            "Put your site online with two projects.",
-            "Show someone your first screen for three seconds. Ask what they remember.",
-            "Make a list of places to apply.",
-          ],
-        },
-        {
           layout: "statement",
-          text: "Thank you for a great semester.",
+          text: "Thank you.",
+          sub: "To the class, and to our TAs, Niya and Inder.",
         },
       ],
     },

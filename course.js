@@ -5675,12 +5675,6 @@ const COURSE = {
           ],
         },
         {
-          layout: "exercise",
-          heading: "In pairs",
-          prompt: "Present one project to your partner in three minutes. Then switch.",
-          time: "10 min",
-        },
-        {
           layout: "statement",
           text: "Thank you.",
           sub: "To the class, and to our TAs, Niya and Inder.",

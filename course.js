@@ -5451,7 +5451,6 @@ const COURSE = {
         "Resume and applying",
         "Interviews",
         "Presenting your work",
-        "Start tonight",
       ],
       readings: [
         {
@@ -5602,18 +5601,6 @@ const COURSE = {
          no contrast pairs. Sources are in the comment above the week. */
       slides: [
         { layout: "title" },
-        {
-          layout: "points",
-          heading: "Today",
-          points: [
-            "Recruiting in 2026",
-            "How recruiting works",
-            "The portfolio",
-            "Resume and applying",
-            "Interviews",
-            "Presenting your work",
-          ],
-        },
 
         /* ========== 01 RECRUITING IN 2026 ========== */
         /* Figma: Andrew Hogan, "Why demand for designers is on the rise",
@@ -5634,11 +5621,6 @@ const COURSE = {
             "“Core design skills are more important than ever.”",
             "Figma, 2026.",
           ],
-        },
-        {
-          layout: "statement",
-          text: "37% of designers now direct AI agents that write code.",
-          sub: "The Design Report 2026, Design Better.",
         },
         {
           layout: "points",
@@ -5665,16 +5647,6 @@ const COURSE = {
             "Offer.",
           ],
         },
-        /* A rough pattern, not a rule. Julia: correct from experience. */
-        {
-          layout: "points",
-          heading: "When",
-          points: [
-            "Large companies: many open August to October.",
-            "Startups: closer to the start date.",
-            "Check each careers page.",
-          ],
-        },
         {
           layout: "columns",
           heading: "Where the roles are",
@@ -5698,11 +5670,6 @@ const COURSE = {
             "Resume",
           ],
         },
-        {
-          layout: "quote",
-          quote: "Going deep into just a few projects is better than having many shallow ones",
-          attribution: "Cornell Career Network",
-        },
         /* The 3-second scan is Julia's figure, from her own experience. */
         {
           layout: "statement",
@@ -5716,20 +5683,6 @@ const COURSE = {
             "Who you are.",
             "What you are looking for.",
             "That the work is good.",
-          ],
-        },
-        {
-          layout: "statement",
-          text: "“Third-year at Berkeley studying cognitive science. Looking for a product design internship for summer 2027.”",
-          sub: "An example first line.",
-        },
-        {
-          layout: "columns",
-          heading: "Ways to build it",
-          items: [
-            { label: "A site builder", list: ["Framer, Webflow, Squarespace", "Fastest"] },
-            { label: "Code, with AI", list: ["Claude Code, GitHub Pages", "Free"] },
-            { label: "A PDF or slides", list: ["Fine for a first application"] },
           ],
         },
         {
@@ -5748,15 +5701,6 @@ const COURSE = {
             "Name the tools.",
             "Say what AI made, and what you changed.",
             "Say which decisions were yours.",
-          ],
-        },
-        {
-          layout: "points",
-          heading: "Leave out",
-          points: [
-            "Work you can't explain.",
-            "Old, weaker work.",
-            "Skill bars.",
           ],
         },
 
@@ -5808,6 +5752,29 @@ const COURSE = {
           ],
         },
 
+        /* Cornell Career Network, "Design Interviews - Whiteboard
+           Challenge". */
+        {
+          layout: "points",
+          heading: "Whiteboard challenge",
+          points: [
+            "They give you a problem.",
+            "You ask questions.",
+            "You sketch.",
+            "You present one solution.",
+          ],
+        },
+        {
+          layout: "points",
+          heading: "App critique",
+          points: [
+            "Who is it for?",
+            "Walk through one task.",
+            "What works?",
+            "What would you change?",
+          ],
+        },
+
         /* ========== 06 PRESENTING YOUR WORK ========== */
         /* Julia's framing: you present your portfolio itself, and in
            some cases slides. Order and questions from Cornell Career
@@ -5817,15 +5784,6 @@ const COURSE = {
           layout: "statement",
           text: "You present your portfolio to your interviewer.",
           sub: "Sometimes as slides. Ask which.",
-        },
-        {
-          layout: "points",
-          heading: "Ask the recruiter",
-          points: [
-            "How long do I have?",
-            "Who will be there?",
-            "Portfolio or slides?",
-          ],
         },
         {
           layout: "points",
@@ -5851,15 +5809,6 @@ const COURSE = {
         },
         {
           layout: "points",
-          heading: "If they ask for slides",
-          points: [
-            "Same story, same order.",
-            "One idea per slide.",
-            "Big pictures, few words.",
-          ],
-        },
-        {
-          layout: "points",
           heading: "Be ready to answer",
           points: [
             "Why this problem?",
@@ -5868,63 +5817,9 @@ const COURSE = {
             "What would you do differently?",
           ],
         },
-        {
-          layout: "points",
-          heading: "Practise",
-          points: [
-            "Out loud, with a timer.",
-            "To a friend who doesn't design.",
-            "If it runs long, cut a section.",
-          ],
-        },
 
-        /* ========== 07 THE OTHER INTERVIEWS ========== */
-        /* Cornell Career Network, "Design Interviews - Whiteboard
-           Challenge". */
-        { layout: "section", text: "The other interviews", num: "07" },
-        {
-          layout: "points",
-          heading: "Whiteboard challenge",
-          points: [
-            "They give you a problem.",
-            "You ask questions.",
-            "You sketch.",
-            "You present one solution.",
-          ],
-        },
-        {
-          layout: "quote",
-          quote: "You are being evaluated on your design thinking and problem solving so talk out loud",
-          attribution: "Cornell Career Network",
-        },
-        {
-          layout: "points",
-          heading: "App critique",
-          points: [
-            "Who is it for?",
-            "Walk through one task.",
-            "What works?",
-            "What would you change?",
-          ],
-        },
-        {
-          layout: "points",
-          heading: "Three stories to have ready",
-          points: [
-            "A disagreement with a teammate.",
-            "A time you were wrong.",
-            "Something you are proud of.",
-          ],
-        },
-
-        /* ========== 08 START TONIGHT ========== */
-        { layout: "section", text: "Start tonight", num: "08" },
-        {
-          layout: "exercise",
-          heading: "On your own",
-          prompt: "Write the first line of your portfolio: who you are and what you are looking for.",
-          time: "5 min",
-        },
+        /* ========== 07 START TONIGHT ========== */
+        { layout: "section", text: "Start tonight", num: "07" },
         {
           layout: "exercise",
           heading: "In pairs",

@@ -5562,8 +5562,8 @@ const COURSE = {
             "## Your resume",
             "",
             "- One page.",
-            "- Written in a text editor such as Google Docs, not in Figma, so the text",
-            "  can be read by the systems companies use.",
+            "- Written in a text editor such as Google Docs, so the text can be read by",
+            "  the systems companies use.",
             "- Your portfolio link at the top.",
             "- Each line says what you did and what came of it.",
             "",
@@ -5629,7 +5629,7 @@ const COURSE = {
         },
         {
           layout: "statement",
-          text: "In September you had no portfolio. Now you have the start of one.",
+          text: "You now have the start of a portfolio.",
         },
 
         /* ========== 02 RECRUITING IN 2026 ========== */
@@ -5660,10 +5660,13 @@ const COURSE = {
           ],
         },
         {
-          layout: "two",
-          heading: "What changed",
-          left: { label: "A few years ago", body: "Polished screens showed skill.\nA working prototype took weeks.\nDesigners handed off to engineers." },
-          right: { label: "2026", body: "AI makes polished screens in minutes.\nA working prototype takes a day.\nMany designers build." },
+          layout: "points",
+          heading: "How designers work in 2026",
+          points: [
+            "AI can make polished screens in minutes.",
+            "A working prototype can take a day.",
+            "Many designers build what they design.",
+          ],
         },
         {
           layout: "statement",
@@ -5673,14 +5676,14 @@ const COURSE = {
         {
           layout: "statement",
           text: "So show more than screens.",
-          sub: "NN/g: roles “will increasingly demand breadth and judgment, not just artifacts”",
+          sub: "NN/g: roles “will increasingly demand breadth and judgment”",
         },
         {
           layout: "points",
           heading: "What this means for your portfolio",
           points: [
-            "Show judgment: why this version, and not the other three.",
-            "Show something that works, not only pictures of it.",
+            "Explain why you chose the version you chose.",
+            "Include something that works, like a prototype people can click.",
             "Say how you used AI, and which decisions were yours.",
             "Be a generalist: research, design, and build a little.",
             "Look at small companies too.",
@@ -5741,14 +5744,13 @@ const COURSE = {
         {
           layout: "statement",
           text: "Apply to all four kinds.",
-          sub: "The first real project is the hardest one to get.",
         },
 
         /* ========== 04 THE PORTFOLIO SITE ========== */
         { layout: "section", text: "The portfolio site", num: "04" },
         {
           layout: "statement",
-          text: "Week 6 was one case study. The portfolio is the site that holds them.",
+          text: "A portfolio is the site that holds your case studies.",
         },
         {
           layout: "points",
@@ -5785,14 +5787,8 @@ const COURSE = {
             "Who you are.",
             "What kind of designer you are.",
             "What you are looking for.",
-            "That the work is good: one strong picture, not ten small ones.",
+            "That the work is good. Lead with one strong picture.",
           ],
-        },
-        {
-          layout: "two",
-          heading: "What the scan sees",
-          left: { label: "Lost them", body: "A loading animation.\n“Welcome to my portfolio.”\nProjects below the fold." },
-          right: { label: "Kept them", body: "Your name and one clear sentence.\nA project, visible right away.\nNothing to wait for." },
         },
         {
           layout: "points",
@@ -5805,10 +5801,9 @@ const COURSE = {
           ],
         },
         {
-          layout: "two",
-          heading: "One sentence",
-          left: { label: "Vague", body: "“Passionate designer who loves solving problems.”" },
-          right: { label: "Clear", body: "“Third-year at Berkeley studying cognitive science. Looking for a product design internship for summer 2027.”" },
+          layout: "statement",
+          text: "“Third-year at Berkeley studying cognitive science. Looking for a product design internship for summer 2027.”",
+          sub: "An example of the one sentence.",
         },
         {
           layout: "points",
@@ -5831,8 +5826,8 @@ const COURSE = {
         },
         {
           layout: "statement",
-          text: "The site is a design project too.",
-          sub: "But the case studies get you the interview. Write them first.",
+          text: "Write the case studies first.",
+          sub: "Then design the site around them.",
         },
 
         /* ========== 05 WHAT GOES IN IT ========== */
@@ -5857,8 +5852,6 @@ const COURSE = {
             "A class project, with more research added.",
           ],
         },
-        /* The last point is the course's Using AI policy, from the Read
-           Me. */
         {
           layout: "points",
           heading: "Show how you used AI",
@@ -5866,7 +5859,6 @@ const COURSE = {
             "Name the tools.",
             "Say what AI made, and what you changed.",
             "Say which decisions were yours, and why.",
-            "“A prototype generated in one prompt with no account of the decisions inside it is not an assignment, it is a screenshot.”",
           ],
         },
         /* Rachel Krause, NN/g. */
@@ -5880,7 +5872,7 @@ const COURSE = {
           heading: "Leave out",
           points: [
             "Anything you can't explain the reasons for.",
-            "Screens with no reasons. AI can make those.",
+            "Screens with no explanation.",
             "Old work that is weaker than your new work.",
             "A list of every tool you have opened.",
             "Skill bars and percentages.",
@@ -5896,7 +5888,7 @@ const COURSE = {
             "One page.",
             "Portfolio link at the top.",
             "Each line: what you did, and what came of it.",
-            "Plain layout. The portfolio shows your design.",
+            "A plain layout is fine.",
           ],
         },
         /* Megan Chan, NN/g: Hang Xu says the ATS does not decide who gets
@@ -5904,14 +5896,13 @@ const COURSE = {
            Figma. */
         {
           layout: "statement",
-          text: "Write it in a text editor, not in Figma.",
+          text: "Write your resume in a text editor like Google Docs.",
           sub: "Hang Xu: “A legible resume means you save time each time you apply to a job.”",
         },
         {
-          layout: "two",
-          heading: "One line of a resume",
-          left: { label: "What you were", body: "“UI/UX designer for a class project.”" },
-          right: { label: "What you did", body: "“Interviewed 6 students and designed a shared-list feature for Reminders. Tested it with 5 people and changed the flow twice.”" },
+          layout: "statement",
+          text: "“Interviewed 6 students and designed a shared-list feature for Reminders. Tested it with 5 people and changed the flow twice.”",
+          sub: "An example of one line: what you did, and what came of it.",
         },
         {
           layout: "points",
@@ -5970,10 +5961,13 @@ const COURSE = {
           sub: "One or two projects from your site, then questions.",
         },
         {
-          layout: "two",
-          heading: "The page and the presentation",
-          left: { label: "Read alone", body: "You are not there.\nSkimmed, in minutes.\nHeadings do the work." },
-          right: { label: "Presented", body: "The same page, with you talking.\nHeard once, in order.\nThey can ask you anything." },
+          layout: "points",
+          heading: "When you present it",
+          points: [
+            "You are there to explain the work.",
+            "They hear it once, in order.",
+            "They can ask you anything.",
+          ],
         },
         {
           layout: "two",
@@ -6031,11 +6025,11 @@ const COURSE = {
           layout: "points",
           heading: "Presenting from your portfolio",
           points: [
-            "Open the case study before the call. Don't search for it live.",
+            "Open the case study before the call.",
             "Scroll slowly. Stop on each picture and talk about it.",
-            "Don't read the page out loud. They can read.",
+            "Talk about the work in your own words.",
             "Skip what doesn't matter for this role. Say that you are skipping it.",
-            "Show the prototype as a video. Live demos break.",
+            "Show the prototype as a video, in case the live one fails.",
             "Leave about a third of the time for questions.",
           ],
         },
@@ -6045,15 +6039,9 @@ const COURSE = {
           points: [
             "Build them from the case study. Same story, same order.",
             "One idea on each slide.",
-            "Big pictures, few words. You say the rest.",
+            "Use big pictures and few words.",
             "Mark what was yours on group work.",
           ],
-        },
-        {
-          layout: "two",
-          heading: "One slide",
-          left: { label: "A page pasted in", body: "Four paragraphs.\nSix small screenshots.\nYou read it to them." },
-          right: { label: "A slide", body: "One screen, large.\nOne line: what changed after testing.\nYou tell the story." },
         },
         {
           layout: "points",
@@ -6073,7 +6061,7 @@ const COURSE = {
             "Out loud, with a timer.",
             "Record yourself once and watch it.",
             "Present to a friend who doesn't design. Ask what they understood.",
-            "If it runs long, cut a section. Don't talk faster.",
+            "If it runs long, cut a section.",
             "“Tell a story; know your portfolio”",
           ],
         },

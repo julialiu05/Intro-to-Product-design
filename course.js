@@ -44,12 +44,12 @@ const COURSE = {
 
   // Which week to surface, AND which theme the whole site wears.
   // Bump this every Wednesday and the site changes its skin.
-  CURRENT_WEEK: 8,
+  CURRENT_WEEK: 9,
 
   // How many week folders sit on the desktop (index.html), counting from 1.
   // The desktop fills up as the course runs: add one each week you release.
   // Nothing else uses this, so it is safe to keep behind CURRENT_WEEK.
-  DESKTOP_WEEKS: 8,
+  DESKTOP_WEEKS: 9,
 
   description: [
     "Most design classes teach you to make things look good. This one is about the part before that: figuring out what to build, for whom, and how you'd know if it worked. We treat design as a sequence of decisions you can defend, not a matter of taste you either have or don't.",
@@ -5442,7 +5442,7 @@ const COURSE = {
       week: 9,
       date: "Dec 10",
       title: "Recruiting and your portfolio",
-      status: "draft",
+      status: "published",
       summary: "",
       agenda: [
         "Recruiting in 2026",

@@ -5407,6 +5407,605 @@ const COURSE = {
         },
       ],
     },
+    /* ------------------------------------------------------------------
+       Week 9: the last lesson. Recruiting, and getting a portfolio
+       ready. Week 6 already taught the case study, so this week is about
+       everything around it: the site that holds the case studies, the
+       resume, applying, and the interviews.
+
+       No homework: it is the last class. The deck ends on an exercise.
+
+       Sources, with wording kept where a slide quotes them:
+       - Cornell Career Network (Cornell Human Ecology), "Design
+         Interviews | Portfolio Review", Mar 2025: 2 to 3 big projects,
+         depth over breadth, the presentation questions, the tips.
+       - Cornell Career Network, "Design Interviews - Whiteboard
+         Challenge": the general process, do's and don'ts, how to
+         practise.
+       - Megan Chan, NN/g, "UX Hiring: Insights from a Design
+         Recruiter", Jan 2026: Hang Xu on who reads an application, the
+         ATS, and resumes.
+       - Rachel Krause, NN/g, "5 Steps to Creating a UX-Design
+         Portfolio", 2019: quality over quantity, curate, one real-world
+         project.
+       - Dan Shilov, "Land Your Dream Design Job", Holloway, 2023, the
+         Whiteboard Challenge section: 30 to 60 minutes, how to split
+         the time, common mistakes.
+       The recruiting calendar slide is a rough pattern from this year's
+       and past postings, not a rule. Julia: correct it from your own
+       experience, and add your own story wherever it fits.
+       ------------------------------------------------------------------ */
+    {
+      week: 9,
+      date: "Dec 10",
+      title: "Recruiting and your portfolio",
+      status: "draft",
+      summary: "",
+      agenda: [
+        "What you leave this class with",
+        "How recruiting works",
+        "The portfolio site",
+        "What goes in it",
+        "Resume and applying",
+        "Interviews",
+        "The interview presentation",
+        "Whiteboard challenge and app critique",
+        "Start tonight",
+      ],
+      readings: [
+        {
+          title: "Design Interviews: Portfolio Review",
+          author: "Cornell Career Network, Cornell Human Ecology",
+          kind: "Post",
+          url: "https://career.cornell.edu/resources/design-interviews-portfolio-review/",
+          note: "One page. How many projects to show, and the questions to answer when you present one. Most of the portfolio review slides come from here.",
+        },
+        {
+          title: "Design Interviews: Whiteboard Challenge",
+          author: "Cornell Career Network",
+          kind: "Post",
+          url: "https://career.cornell.edu/resources/design-interviews-whiteboard-challenge/",
+          note: "What happens in a whiteboard challenge, what to ask, and how to practise with a friend.",
+        },
+        {
+          title: "UX Hiring: Insights from a Design Recruiter",
+          author: "Megan Chan, Nielsen Norman Group",
+          kind: "Post",
+          url: "https://www.nngroup.com/articles/ux-hiring-insights/",
+          note: "Hang Xu, a designer who became a recruiter, on who reads your application first and what applicant tracking systems really do.",
+        },
+        {
+          title: "Whiteboard Challenge, from Land Your Dream Design Job",
+          author: "Dan Shilov, Holloway",
+          kind: "Book chapter",
+          optional: true,
+          url: "https://holloway.com/g/land-your-dream-design-job/sections/whiteboard-challenge",
+          note: "Optional. A longer guide to the whiteboard challenge: how to split the time and the mistakes people make.",
+        },
+        {
+          title: "5 Steps to Creating a UX-Design Portfolio",
+          author: "Rachel Krause, Nielsen Norman Group",
+          kind: "Post",
+          optional: true,
+          url: "https://www.nngroup.com/articles/ux-design-portfolios/",
+          note: "Optional. From Week 6. Read it again now that you are building the whole site and not one page.",
+        },
+        {
+          title: "Cofolios",
+          author: "Cofolios",
+          kind: "Post",
+          optional: true,
+          url: "https://www.cofolios.com/",
+          note: "Optional. Portfolios of students who got design internships. Look at how many projects they show and what the first screen says.",
+        },
+      ],
+      materials: [],
+      docs: [
+        {
+          name: "Recruiting checklist.md",
+          kind: "Read Me",
+          state: "Start here",
+          body: [
+            "# Recruiting checklist",
+            "",
+            "What to have ready before you apply for a design internship or a first job.",
+            "",
+            "---",
+            "",
+            "## Your portfolio site",
+            "",
+            "- A first screen that says who you are and what you want, in one sentence.",
+            "- Two or three projects, each one click away.",
+            "- Each project is a case study, in the shape from Week 6.",
+            "- An About page with a photo or something personal, and a way to reach you.",
+            "- A link to your resume as a PDF.",
+            "- It works on a phone.",
+            "- Every link works. Ask a friend to click all of them.",
+            "",
+            "## Your projects from this class",
+            "",
+            "- Project 1: your group case study page and prototype. Say which parts",
+            "  were yours.",
+            "- Project 2, with AGI, Inc.: you signed an NDA. Ask Julia what you can",
+            "  show before you put any of it online.",
+            "",
+            "## Your resume",
+            "",
+            "- One page.",
+            "- Written in a text editor such as Google Docs, not in Figma, so the text",
+            "  can be read by the systems companies use.",
+            "- Your portfolio link at the top.",
+            "- Each line says what you did and what came of it.",
+            "",
+            "## Applying",
+            "",
+            "- Keep a list: company, role, date applied, who you know there, status.",
+            "- Check each company's careers page. Dates are different everywhere.",
+            "- Ask for a referral from someone who has seen your work.",
+            "",
+            "## Interviews",
+            "",
+            "- A slide deck of one or two projects, not your website. One idea on each",
+            "  slide, the prototype as a video, and a PDF copy.",
+            "- Ask the recruiter how long you have and who will be there.",
+            "- Present it out loud with a timer, once to a friend who does not design.",
+            "- Practise a whiteboard challenge with a friend, with a timer.",
+            "- Pick one app you use every day and practise critiquing it out loud.",
+            "- Three stories ready: a disagreement, a mistake, and something you are",
+            "  proud of.",
+            "",
+            "---",
+            "",
+            "## Reading",
+            "",
+            "Cornell's two pages on design interviews:",
+            "<https://career.cornell.edu/resources/design-interviews-portfolio-review/>",
+            "<https://career.cornell.edu/resources/design-interviews-whiteboard-challenge/>",
+            "",
+            "A recruiter on who reads your application:",
+            "<https://www.nngroup.com/articles/ux-hiring-insights/>",
+          ],
+        },
+      ],
+      slides: [
+        { layout: "title" },
+        {
+          layout: "points",
+          heading: "Today",
+          points: [
+            "What you leave this class with",
+            "How recruiting works",
+            "The portfolio site",
+            "What goes in it",
+            "Resume and applying",
+            "Interviews",
+            "The interview presentation",
+            "Start tonight",
+          ],
+        },
+
+        /* ========== 01 WHAT YOU LEAVE WITH ========== */
+        { layout: "section", text: "What you leave with", num: "01" },
+        {
+          layout: "two",
+          heading: "Two projects",
+          left: { label: "Project 1", body: "A feature for a real app.\nResearch, a prototype, a case study page." },
+          right: { label: "Project 2", body: "A product with AGI, Inc.\nA real client, a team, four weeks." },
+        },
+        {
+          layout: "statement",
+          text: "In September you had no portfolio. Now you have the start of one.",
+        },
+
+        /* ========== 02 HOW RECRUITING WORKS ========== */
+        { layout: "section", text: "How recruiting works", num: "02" },
+        {
+          layout: "points",
+          heading: "The steps",
+          points: [
+            "You apply: resume and a portfolio link.",
+            "Someone looks at your portfolio.",
+            "A recruiter calls you.",
+            "Portfolio review: you present one or two projects.",
+            "A design exercise: whiteboard, app critique, or take-home.",
+            "Conversations with the team.",
+            "An offer.",
+          ],
+        },
+        {
+          layout: "statement",
+          text: "Your portfolio decides whether steps 3 to 7 happen.",
+        },
+        /* Megan Chan, NN/g, quoting Hang Xu. Also on the Week 6 deck. */
+        {
+          layout: "quote",
+          quote: "Oftentimes, you’re being evaluated by a recruiter who’s never done design before",
+          attribution: "Hang Xu, design recruiter, on the NN/g UX Podcast",
+        },
+        /* A rough pattern, not a rule. Julia: correct from experience. */
+        {
+          layout: "points",
+          heading: "When",
+          points: [
+            "Summer internships at large companies: many open August to October.",
+            "Some open later, into winter.",
+            "Startups hire closer to the start date, often in spring.",
+            "Dates are different at every company. Check the careers page.",
+          ],
+        },
+        {
+          layout: "columns",
+          heading: "Where the roles are",
+          items: [
+            { label: "Large companies", body: "A set program.", list: ["Opens early", "Many applicants", "Several interview rounds"] },
+            { label: "Startups", body: "No program.", list: ["Hires late", "Often found through people", "You do more kinds of work"] },
+            { label: "Agencies and studios", body: "Client work.", list: ["Many short projects", "Visual craft matters a lot"] },
+            { label: "On campus", body: "Clubs, labs, student startups.", list: ["Easiest first project with real users"] },
+          ],
+        },
+        {
+          layout: "statement",
+          text: "Apply to all four kinds.",
+          sub: "The first real project is the hardest one to get.",
+        },
+
+        /* ========== 03 THE PORTFOLIO SITE ========== */
+        { layout: "section", text: "The portfolio site", num: "03" },
+        {
+          layout: "statement",
+          text: "Week 6 was one case study. The portfolio is the site that holds them.",
+        },
+        {
+          layout: "points",
+          heading: "Four parts",
+          points: [
+            "Home: who you are, and your projects.",
+            "Two or three case studies.",
+            "About: you as a person, and how to reach you.",
+            "Resume: a PDF, one click away.",
+          ],
+        },
+        /* Cornell Career Network, "Design Interviews | Portfolio Review". */
+        {
+          layout: "quote",
+          quote: "Going deep into just a few projects is better than having many shallow ones",
+          attribution: "Cornell Career Network",
+        },
+        {
+          layout: "statement",
+          text: "Two or three projects.",
+          sub: "Cornell: “2-3 big projects in the industry that you’re looking to join but definitely have some variety”",
+        },
+        {
+          layout: "points",
+          heading: "The first screen",
+          points: [
+            "Your name.",
+            "One sentence: what you do and what you are looking for.",
+            "Your projects, visible without clicking.",
+            "For each project: a picture, a title, and one line on what it is.",
+          ],
+        },
+        {
+          layout: "two",
+          heading: "One sentence",
+          left: { label: "Vague", body: "“Passionate designer who loves solving problems.”" },
+          right: { label: "Clear", body: "“Third-year at Berkeley studying cognitive science. Looking for a product design internship for summer 2027.”" },
+        },
+        {
+          layout: "points",
+          heading: "About",
+          points: [
+            "A photo, or something else that is yours.",
+            "Where you study and what you are interested in.",
+            "What you do outside design.",
+            "Your email and LinkedIn.",
+          ],
+        },
+        {
+          layout: "columns",
+          heading: "Ways to build it",
+          items: [
+            { label: "A site builder", body: "Framer, Webflow, Squarespace.", list: ["Fastest", "Templates look alike"] },
+            { label: "Code, with AI", body: "The class skills, Claude Code, GitHub Pages.", list: ["Free", "Looks like yours", "You did this in Project 1"] },
+            { label: "A PDF or slides", body: "Fine for a first application.", list: ["You need a deck for interviews anyway"] },
+          ],
+        },
+        {
+          layout: "statement",
+          text: "The site is a design project too.",
+          sub: "But the case studies get you the interview. Write them first.",
+        },
+
+        /* ========== 04 WHAT GOES IN IT ========== */
+        { layout: "section", text: "What goes in it", num: "04" },
+        {
+          layout: "points",
+          heading: "From this class",
+          points: [
+            "Project 1: your case study page is already written. Move it to your own site.",
+            "Say which parts were yours. It was group work.",
+            "Project 2: a real client and a team. Rare for a first portfolio.",
+            "You signed an NDA for Project 2. Ask Julia what you can show before it goes online.",
+          ],
+        },
+        {
+          layout: "points",
+          heading: "Where a third project comes from",
+          points: [
+            "A club, a lab, or a student startup that needs a designer.",
+            "A hackathon.",
+            "A problem of your own, with real people you tested it on.",
+            "A class project, with more research added.",
+          ],
+        },
+        /* Rachel Krause, NN/g. */
+        {
+          layout: "quote",
+          quote: "Quality over quantity is the best rule to follow when putting together your portfolio.",
+          attribution: "Rachel Krause, Nielsen Norman Group",
+        },
+        {
+          layout: "points",
+          heading: "Leave out",
+          points: [
+            "Anything you can't explain the reasons for.",
+            "Old work that is weaker than your new work.",
+            "A list of every tool you have opened.",
+            "Skill bars and percentages.",
+          ],
+        },
+
+        /* ========== 05 RESUME AND APPLYING ========== */
+        { layout: "section", text: "Resume and applying", num: "05" },
+        {
+          layout: "points",
+          heading: "The resume",
+          points: [
+            "One page.",
+            "Portfolio link at the top.",
+            "Each line: what you did, and what came of it.",
+            "Plain layout. The portfolio shows your design.",
+          ],
+        },
+        /* Megan Chan, NN/g: Hang Xu says the ATS does not decide who gets
+           an interview, and to write the resume in a text editor, not
+           Figma. */
+        {
+          layout: "statement",
+          text: "Write it in a text editor, not in Figma.",
+          sub: "Hang Xu: “A legible resume means you save time each time you apply to a job.”",
+        },
+        {
+          layout: "two",
+          heading: "One line of a resume",
+          left: { label: "What you were", body: "“UI/UX designer for a class project.”" },
+          right: { label: "What you did", body: "“Interviewed 6 students and designed a shared-list feature for Reminders. Tested it with 5 people and changed the flow twice.”" },
+        },
+        {
+          layout: "points",
+          heading: "Applying",
+          points: [
+            "Keep a list: company, role, date, who you know there, status.",
+            "Ask for referrals from people who have seen your work.",
+            "Talk to designers one or two years ahead of you. Ask how they got in.",
+            "Expect many rejections and many with no reply. That is normal.",
+          ],
+        },
+
+        /* ========== 06 INTERVIEWS ========== */
+        { layout: "section", text: "Interviews", num: "06" },
+        {
+          layout: "columns",
+          heading: "Four kinds",
+          items: [
+            { label: "Portfolio review", body: "You present your work.", list: ["One or two projects", "Then questions"] },
+            { label: "Whiteboard challenge", body: "You solve a new problem, live.", list: ["30 to 60 minutes", "Out loud"] },
+            { label: "App critique", body: "You talk through an app you know.", list: ["What works", "What you would change, and why"] },
+            { label: "Conversation", body: "How you work with people.", list: ["Stories from your projects"] },
+          ],
+        },
+        {
+          layout: "statement",
+          text: "We'll start with the one you can prepare for the most.",
+        },
+
+        /* ========== 07 THE INTERVIEW PRESENTATION ========== */
+        /* Cornell Career Network, "Design Interviews | Portfolio Review":
+           outline your structure first, the project presentation flow,
+           and the tips. Wording is theirs where quoted. The time split
+           and the slide advice are general practice, not from a source. */
+        { layout: "section", text: "The interview presentation", num: "07" },
+        {
+          layout: "statement",
+          text: "You present your work to the team, live.",
+          sub: "A slide deck, one or two projects, then questions.",
+        },
+        {
+          layout: "two",
+          heading: "The page and the presentation",
+          left: { label: "Case study page", body: "Read without you.\nSkimmed, in minutes.\nHeadings do the work." },
+          right: { label: "Presentation", body: "You are in the room.\nHeard once, in order.\nThey can ask you anything." },
+        },
+        {
+          layout: "statement",
+          text: "Don't scroll through your website.",
+          sub: "Cornell Career Network: “Make a slide deck”",
+        },
+        {
+          layout: "points",
+          heading: "Before you build it, ask the recruiter",
+          points: [
+            "How long do I have?",
+            "How many people will be there, and what do they do?",
+            "How many projects do you want to see?",
+            "Is it in person or on a call?",
+          ],
+        },
+        {
+          layout: "points",
+          heading: "The deck",
+          points: [
+            "You, in one minute.",
+            "What you are about to show, in one slide.",
+            "Project one, in depth.",
+            "Project two, shorter.",
+            "What you learned.",
+            "Questions.",
+          ],
+        },
+        {
+          layout: "points",
+          heading: "One project, in order",
+          points: [
+            "The user problem, and why it mattered.",
+            "Your role, and who else was on the team.",
+            "How you made decisions.",
+            "What didn't go to plan, and what you did about it.",
+            "What you made, running.",
+            "How you know it worked.",
+            "What you would do differently.",
+          ],
+        },
+        {
+          layout: "quote",
+          quote: "Have a solid flow and clear process; don’t jump around the project timeline",
+          attribution: "Cornell Career Network",
+        },
+        {
+          layout: "points",
+          heading: "The slides",
+          points: [
+            "One idea on each slide.",
+            "Big pictures, few words. You say the rest.",
+            "Show the prototype as a video. Live demos break.",
+            "Mark what was yours on group work.",
+            "Leave about a third of the time for questions.",
+          ],
+        },
+        {
+          layout: "two",
+          heading: "One slide",
+          left: { label: "A page pasted in", body: "Four paragraphs.\nSix small screenshots.\nYou read it to them." },
+          right: { label: "A slide", body: "One screen, large.\nOne line: what changed after testing.\nYou tell the story." },
+        },
+        {
+          layout: "points",
+          heading: "Be ready to answer",
+          points: [
+            "Why did you choose this problem?",
+            "How did you validate your design decisions?",
+            "What did your teammates rely on you for?",
+            "What didn't go to plan?",
+            "“What would you do differently if you had to do this project again?”",
+          ],
+        },
+        {
+          layout: "points",
+          heading: "Practise",
+          points: [
+            "Out loud, with a timer.",
+            "Record yourself once and watch it.",
+            "Present to a friend who doesn't design. Ask what they understood.",
+            "If it runs long, cut a section. Don't talk faster.",
+            "“Tell a story; know your portfolio”",
+          ],
+        },
+        {
+          layout: "points",
+          heading: "On the day",
+          points: [
+            "Have the deck as a PDF too.",
+            "Test the screen share before the call.",
+            "Say the structure first, then follow it.",
+            "Stop for questions between projects.",
+            "If you don't know, say so, and say how you would find out.",
+          ],
+        },
+
+        /* ========== 08 THE OTHER INTERVIEWS ========== */
+        { layout: "section", text: "The other interviews", num: "08" },
+        /* Cornell's general process for the whiteboard challenge. */
+        {
+          layout: "points",
+          heading: "Whiteboard challenge",
+          points: [
+            "The interviewer gives you a problem.",
+            "You ask questions.",
+            "You brainstorm and sketch.",
+            "You sum up and present one solution.",
+          ],
+        },
+        /* Cornell: "Journey to end results matter more than the final
+           product", "Vocalize your thought process". */
+        {
+          layout: "quote",
+          quote: "You are being evaluated on your design thinking and problem solving so talk out loud",
+          attribution: "Cornell Career Network",
+        },
+        /* Left from Cornell's do's. Right from Cornell's don'ts and Dan
+           Shilov's common mistakes. */
+        {
+          layout: "two",
+          heading: "In the room",
+          left: { label: "Do", body: "Ask questions first.\nSay your assumptions.\nSketch.\nUse the interviewer's feedback." },
+          right: { label: "Don't", body: "Jump straight to a solution.\nSpend more than half the time on questions.\nWork in silence." },
+        },
+        {
+          layout: "points",
+          heading: "App critique",
+          points: [
+            "Who is it for, and what are they trying to do?",
+            "Walk through one task, screen by screen.",
+            "What works, and why?",
+            "What would you change, and what would it cost?",
+          ],
+        },
+        {
+          layout: "points",
+          heading: "Three stories to have ready",
+          points: [
+            "A time you disagreed with a teammate.",
+            "A time you were wrong.",
+            "Something you are proud of.",
+          ],
+        },
+        {
+          layout: "statement",
+          text: "You have done all of these in this class.",
+          sub: "Critique, presenting to a client, working in a team, changing your mind after a test.",
+        },
+
+        /* ========== 07 START TONIGHT ========== */
+        { layout: "section", text: "Start tonight", num: "09" },
+        {
+          layout: "exercise",
+          heading: "On your own",
+          prompt: "Write the one sentence for your first screen: who you are and what you are looking for. Then list the two or three projects that go under it.",
+          time: "10 min",
+        },
+        {
+          layout: "exercise",
+          heading: "In pairs",
+          prompt: "Present one of your projects to your partner in three minutes, in order: the problem, your role, one decision, what went wrong, what you made. Your partner asks: what would you do differently? Then switch.",
+          time: "10 min",
+        },
+        {
+          layout: "points",
+          heading: "Over break",
+          points: [
+            "Put your site online with two projects.",
+            "Send it to one person and ask what they understood.",
+            "Make the list of places to apply.",
+            "Practise one whiteboard challenge with a friend.",
+          ],
+        },
+        {
+          layout: "statement",
+          text: "Thank you for a great semester.",
+        },
+      ],
+    },
   ],
 };
 

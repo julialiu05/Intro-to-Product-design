@@ -5483,14 +5483,14 @@ const COURSE = {
           author: "Kate Moran, Raluca Budiu and Sarah Gibbons, Nielsen Norman Group",
           kind: "Post",
           url: "https://www.nngroup.com/articles/state-of-ux-2026/",
-          note: "The honest picture of this year: entry-level roles are scarce, and what counts now is breadth and judgment.",
+          note: "Where the field is this year, and what counts now: breadth and judgment, not only screens.",
         },
         {
           title: "Why demand for designers is on the rise",
           author: "Andrew Hogan, Figma",
           kind: "Post",
           url: "https://www.figma.com/blog/why-demand-for-designers-is-on-the-rise/",
-          note: "What design hiring managers told Figma in 2026: more senior hiring than junior, AI tools expected, and core design skills still first.",
+          note: "What design hiring managers told Figma in 2026: the need for designers is steady or growing, AI tools are expected, and core design skills still come first.",
         },
         {
           title: "The Design Report 2026",
@@ -5540,7 +5540,8 @@ const COURSE = {
             "",
             "## Your portfolio site",
             "",
-            "- A first screen that says who you are and what you want, in one sentence.",
+            "- A first screen that passes the 3-second scan: who you are, what you do",
+            "  and what you want, with a project visible right away.",
             "- Two or three projects, each one click away.",
             "- Each project is a case study, in the shape from Week 6.",
             "- Each project says how you used AI: the tools, what it made, and which",
@@ -5644,18 +5645,7 @@ const COURSE = {
         { layout: "section", text: "Recruiting in 2026", num: "02" },
         {
           layout: "statement",
-          text: "It is a hard year to start.",
-          sub: "Nielsen Norman Group, State of UX 2026: entry-level positions “remain scarce and highly competitive”",
-        },
-        {
-          layout: "two",
-          heading: "What hiring managers told Figma",
-          left: { label: "Senior", body: "56% say there is increasing demand for senior design hires." },
-          right: { label: "Junior", body: "25% are hiring for more junior roles." },
-        },
-        {
-          layout: "statement",
-          text: "But companies still need designers.",
+          text: "Companies still need designers.",
           sub: "82% of design leaders say their need for designers has increased or stayed steady. Figma, February 2026.",
         },
         {
@@ -5681,13 +5671,8 @@ const COURSE = {
           sub: "14% ship production code. The Design Report 2026, Design Better.",
         },
         {
-          layout: "quote",
-          quote: "If you’re just slapping together components from a design system, you’re already replaceable by AI.",
-          attribution: "Nielsen Norman Group, State of UX 2026",
-        },
-        {
           layout: "statement",
-          text: "Screens alone no longer show what you can do.",
+          text: "So show more than screens.",
           sub: "NN/g: roles “will increasingly demand breadth and judgment, not just artifacts”",
         },
         {
@@ -5785,6 +5770,29 @@ const COURSE = {
           layout: "statement",
           text: "Two or three projects.",
           sub: "Cornell: “2-3 big projects in the industry that you’re looking to join but definitely have some variety”",
+        },
+        /* The 3-second scan is Julia's figure, from her own experience.
+           It is not from a source, so it carries no attribution. */
+        {
+          layout: "statement",
+          text: "The 3-second scan.",
+          sub: "Someone opens your portfolio and decides in about three seconds whether to keep looking.",
+        },
+        {
+          layout: "points",
+          heading: "In 3 seconds, they should know",
+          points: [
+            "Who you are.",
+            "What kind of designer you are.",
+            "What you are looking for.",
+            "That the work is good: one strong picture, not ten small ones.",
+          ],
+        },
+        {
+          layout: "two",
+          heading: "What the scan sees",
+          left: { label: "Lost them", body: "A loading animation.\n“Welcome to my portfolio.”\nProjects below the fold." },
+          right: { label: "Kept them", body: "Your name and one clear sentence.\nA project, visible right away.\nNothing to wait for." },
         },
         {
           layout: "points",
@@ -5912,7 +5920,7 @@ const COURSE = {
             "Keep a list: company, role, date, who you know there, status.",
             "Ask for referrals from people who have seen your work.",
             "Talk to designers one or two years ahead of you. Ask how they got in.",
-            "Expect many rejections and many with no reply. That is normal.",
+            "No reply is common. Keep applying.",
           ],
         },
 
@@ -6153,7 +6161,7 @@ const COURSE = {
           heading: "Over break",
           points: [
             "Put your site online with two projects.",
-            "Send it to one person and ask what they understood.",
+            "Show someone your first screen for three seconds. Ask what they remember.",
             "Make the list of places to apply.",
             "Practise one whiteboard challenge with a friend.",
           ],

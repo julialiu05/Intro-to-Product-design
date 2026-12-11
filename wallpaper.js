@@ -39,11 +39,11 @@
      { src: "img/wall-13.jpg", ink: "light" },   crescent moon, pastel clouds, glowing birds
      { src: "img/wall-14.jpg", ink: "light" },   glitter night, a bunny, a cat and a bear afloat
      { src: "img/wall-15.jpg", ink: "light" },   a girl on a golden magic circle of flowers */
-/* An entry can be a picture (`src`) or a CSS gradient (`css`). The one below
-   is a plain blue gradient in the manner of a macOS default wallpaper. The
-   same string is Week 9's deck `background` in course.js. */
+/* An entry can be a picture (`src`) or a CSS gradient (`css`). wall-3 is
+   the painted landscape: wildflowers in front of a bay. Its sky is pale, so
+   the ink is dark. It is also Week 9's deck `background` in course.js. */
 var WALLPAPERS = [
-  { css: "radial-gradient(90% 70% at 15% 110%, #9bd8ff 0%, transparent 60%), radial-gradient(80% 60% at 95% 85%, #5ea8ff 0%, transparent 60%), radial-gradient(100% 80% at 70% -10%, #0a3a9c 0%, transparent 65%), linear-gradient(165deg, #0b2a7a 0%, #1f6fe0 55%, #7cc4ff 100%)", ink: "light" },
+  { src: "img/wall-3.jpg", ink: "dark" },
 ];
 
 var WALL_EVERY = 30000;   /* ms between changes */

@@ -5545,9 +5545,11 @@ const COURSE = {
             "",
             "## Interviews",
             "",
-            "- A slide deck of one or two projects, not your website. One idea on each",
-            "  slide, the prototype as a video, and a PDF copy.",
-            "- Ask the recruiter how long you have and who will be there.",
+            "- One or two case studies on your portfolio that you can present out loud.",
+            "- Ask the recruiter how long you have, who will be there, and whether",
+            "  they want you to present from your portfolio or from slides.",
+            "- If they want slides: one idea on each slide, the prototype as a video.",
+            "- A PDF copy, in case the site will not load.",
             "- Present it out loud with a timer, once to a friend who does not design.",
             "- Practise a whiteboard challenge with a friend, with a timer.",
             "- Pick one app you use every day and practise critiquing it out loud.",
@@ -5708,7 +5710,7 @@ const COURSE = {
           items: [
             { label: "A site builder", body: "Framer, Webflow, Squarespace.", list: ["Fastest", "Templates look alike"] },
             { label: "Code, with AI", body: "The class skills, Claude Code, GitHub Pages.", list: ["Free", "Looks like yours", "You did this in Project 1"] },
-            { label: "A PDF or slides", body: "Fine for a first application.", list: ["You need a deck for interviews anyway"] },
+            { label: "A PDF or slides", body: "Fine for a first application.", list: ["Some interviews ask for slides anyway"] },
           ],
         },
         {
@@ -5799,7 +5801,7 @@ const COURSE = {
           layout: "columns",
           heading: "Four kinds",
           items: [
-            { label: "Portfolio review", body: "You present your work.", list: ["One or two projects", "Then questions"] },
+            { label: "Portfolio review", body: "You present your portfolio.", list: ["One or two projects", "Sometimes as slides", "Then questions"] },
             { label: "Whiteboard challenge", body: "You solve a new problem, live.", list: ["30 to 60 minutes", "Out loud"] },
             { label: "App critique", body: "You talk through an app you know.", list: ["What works", "What you would change, and why"] },
             { label: "Conversation", body: "How you work with people.", list: ["Stories from your projects"] },
@@ -5813,24 +5815,33 @@ const COURSE = {
         /* ========== 07 THE INTERVIEW PRESENTATION ========== */
         /* Cornell Career Network, "Design Interviews | Portfolio Review":
            outline your structure first, the project presentation flow,
-           and the tips. Wording is theirs where quoted. The time split
-           and the slide advice are general practice, not from a source. */
+           and the tips. Wording is theirs where quoted. Julia's framing:
+           you present your portfolio itself to the interviewer, and in
+           some cases present it as slides. The time split, the advice on
+           presenting from the site and the slide advice are general
+           practice, not from a source. */
         { layout: "section", text: "The interview presentation", num: "07" },
         {
           layout: "statement",
-          text: "You present your work to the team, live.",
-          sub: "A slide deck, one or two projects, then questions.",
+          text: "You present your portfolio to your interviewer, live.",
+          sub: "One or two projects from your site, then questions.",
         },
         {
           layout: "two",
           heading: "The page and the presentation",
-          left: { label: "Case study page", body: "Read without you.\nSkimmed, in minutes.\nHeadings do the work." },
-          right: { label: "Presentation", body: "You are in the room.\nHeard once, in order.\nThey can ask you anything." },
+          left: { label: "Read alone", body: "You are not there.\nSkimmed, in minutes.\nHeadings do the work." },
+          right: { label: "Presented", body: "The same page, with you talking.\nHeard once, in order.\nThey can ask you anything." },
+        },
+        {
+          layout: "two",
+          heading: "Two forms",
+          left: { label: "Your portfolio", body: "The usual one.\nYou open your site and walk through a case study.\nMost first interviews." },
+          right: { label: "Slides", body: "In some cases.\nThey ask for a deck.\nA longer slot, or a panel of several people." },
         },
         {
           layout: "statement",
-          text: "Don't scroll through your website.",
-          sub: "Cornell Career Network: “Make a slide deck”",
+          text: "Either way, you are telling the story of a project.",
+          sub: "Ask which form they expect.",
         },
         {
           layout: "points",
@@ -5839,15 +5850,16 @@ const COURSE = {
             "How long do I have?",
             "How many people will be there, and what do they do?",
             "How many projects do you want to see?",
+            "Do I present from my portfolio, or do you want slides?",
             "Is it in person or on a call?",
           ],
         },
         {
           layout: "points",
-          heading: "The deck",
+          heading: "The order",
           points: [
             "You, in one minute.",
-            "What you are about to show, in one slide.",
+            "What you are about to show, in a sentence or two.",
             "Project one, in depth.",
             "Project two, shorter.",
             "What you learned.",
@@ -5874,13 +5886,24 @@ const COURSE = {
         },
         {
           layout: "points",
-          heading: "The slides",
+          heading: "Presenting from your portfolio",
           points: [
+            "Open the case study before the call. Don't search for it live.",
+            "Scroll slowly. Stop on each picture and talk about it.",
+            "Don't read the page out loud. They can read.",
+            "Skip what doesn't matter for this role. Say that you are skipping it.",
+            "Show the prototype as a video. Live demos break.",
+            "Leave about a third of the time for questions.",
+          ],
+        },
+        {
+          layout: "points",
+          heading: "If they ask for slides",
+          points: [
+            "Build them from the case study. Same story, same order.",
             "One idea on each slide.",
             "Big pictures, few words. You say the rest.",
-            "Show the prototype as a video. Live demos break.",
             "Mark what was yours on group work.",
-            "Leave about a third of the time for questions.",
           ],
         },
         {
@@ -5915,7 +5938,7 @@ const COURSE = {
           layout: "points",
           heading: "On the day",
           points: [
-            "Have the deck as a PDF too.",
+            "Have a PDF copy, in case the site or the wifi fails.",
             "Test the screen share before the call.",
             "Say the structure first, then follow it.",
             "Stop for questions between projects.",

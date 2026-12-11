@@ -39,11 +39,12 @@
      { src: "img/wall-13.jpg", ink: "light" },   crescent moon, pastel clouds, glowing birds
      { src: "img/wall-14.jpg", ink: "light" },   glitter night, a bunny, a cat and a bear afloat
      { src: "img/wall-15.jpg", ink: "light" },   a girl on a golden magic circle of flowers */
-/* An entry can be a picture (`src`) or a CSS gradient (`css`). wall-3 is
-   the painted landscape: wildflowers in front of a bay. Its sky is pale, so
-   the ink is dark. It is also Week 9's deck `background` in course.js. */
+/* An entry can be a picture (`src`) or a CSS gradient (`css`). This one is
+   the iOS beach from Week 5: teal sea over sand, seen from above. The menu
+   bar sits on the teal, so the ink is light. It is also Week 9's deck
+   `background` in course.js. */
 var WALLPAPERS = [
-  { src: "img/wall-3.jpg", ink: "dark" },
+  { src: "img/w5/ios-beach-background.jpg", ink: "light" },
 ];
 
 var WALL_EVERY = 30000;   /* ms between changes */

@@ -5443,10 +5443,10 @@ const COURSE = {
       date: "Dec 10",
       title: "Recruiting and your portfolio",
       status: "published",
-      /* A plain look for the last week: the painted landscape (wall-3,
-         the same one the desktop wears, in wallpaper.js), the system
+      /* A plain look for the last week: the iOS beach photo from Week 5
+         (the same one the desktop wears, in wallpaper.js), the system
          pointer, no shooting stars, no dust. */
-      background: "img/wall-3.jpg",
+      background: "img/w5/ios-beach-background.jpg",
       fx: { cursor: "auto", stars: false, trail: false },
       summary: "",
       agenda: [

@@ -5445,15 +5445,12 @@ const COURSE = {
       status: "draft",
       summary: "",
       agenda: [
-        "What you leave this class with",
         "Recruiting in 2026",
         "How recruiting works",
-        "The portfolio site",
-        "What goes in it",
+        "The portfolio",
         "Resume and applying",
         "Interviews",
-        "The interview presentation",
-        "Whiteboard challenge and app critique",
+        "Presenting your work",
         "Start tonight",
       ],
       readings: [
@@ -5601,255 +5598,147 @@ const COURSE = {
           ],
         },
       ],
+      /* Short on purpose: Julia asked for a tight deck, plain wording,
+         no contrast pairs. Sources are in the comment above the week. */
       slides: [
         { layout: "title" },
         {
           layout: "points",
           heading: "Today",
           points: [
-            "What you leave this class with",
             "Recruiting in 2026",
             "How recruiting works",
-            "The portfolio site",
-            "What goes in it",
+            "The portfolio",
             "Resume and applying",
             "Interviews",
-            "The interview presentation",
-            "Start tonight",
+            "Presenting your work",
           ],
         },
 
-        /* ========== 01 WHAT YOU LEAVE WITH ========== */
-        { layout: "section", text: "What you leave with", num: "01" },
-        {
-          layout: "two",
-          heading: "Two projects",
-          left: { label: "Project 1", body: "A feature for a real app.\nResearch, a prototype, a case study page." },
-          right: { label: "Project 2", body: "A product with AGI, Inc.\nA real client, a team, four weeks." },
-        },
-        {
-          layout: "statement",
-          text: "You now have the start of a portfolio.",
-        },
-
-        /* ========== 02 RECRUITING IN 2026 ========== */
-        /* Sources, wording kept where quoted:
-           - NN/g, "State of UX 2026: Design Deeper to Differentiate",
-             Jan 16 2026.
-           - Andrew Hogan, Figma, "Why demand for designers is on the
-             rise", Feb 10 2026, from Figma's survey of design hiring
-             managers. Sample size is in the full report, not the post.
-           - Design Better, "The Design Report 2026": tools (n=591), and
-             the share of designers directing AI agents that write code.
-           The "What changed" slide is a summary, not a quote. */
-        { layout: "section", text: "Recruiting in 2026", num: "02" },
+        /* ========== 01 RECRUITING IN 2026 ========== */
+        /* Figma: Andrew Hogan, "Why demand for designers is on the rise",
+           Feb 2026, a survey of design hiring managers. Design Better,
+           "The Design Report 2026". */
+        { layout: "section", text: "Recruiting in 2026", num: "01" },
         {
           layout: "statement",
           text: "Companies still need designers.",
-          sub: "82% of design leaders say their need for designers has increased or stayed steady. Figma, February 2026.",
+          sub: "82% of design leaders say their need has increased or stayed steady. Figma, 2026.",
         },
         {
           layout: "points",
-          heading: "What they ask for now",
+          heading: "What hiring managers ask for",
           points: [
-            "73% see an increasing need for candidates to be proficient in AI tools.",
+            "73% see a growing need for AI tool skills.",
             "79% say the same of designing AI products.",
             "“Core design skills are more important than ever.”",
-            "“taste and intuition take an increasingly important role in hiring”",
-            "Andrew Hogan, Figma, from a survey of design hiring managers.",
-          ],
-        },
-        {
-          layout: "points",
-          heading: "How designers work in 2026",
-          points: [
-            "AI can make polished screens in minutes.",
-            "A working prototype can take a day.",
-            "Many designers build what they design.",
+            "Figma, 2026.",
           ],
         },
         {
           layout: "statement",
           text: "37% of designers now direct AI agents that write code.",
-          sub: "14% ship production code. The Design Report 2026, Design Better.",
-        },
-        {
-          layout: "statement",
-          text: "So show more than screens.",
-          sub: "NN/g: roles “will increasingly demand breadth and judgment”",
+          sub: "The Design Report 2026, Design Better.",
         },
         {
           layout: "points",
-          heading: "What this means for your portfolio",
+          heading: "For your portfolio",
           points: [
-            "Explain why you chose the version you chose.",
-            "Include something that works, like a prototype people can click.",
-            "Say how you used AI, and which decisions were yours.",
-            "Be a generalist: research, design, and build a little.",
-            "Look at small companies too.",
+            "Explain your choices.",
+            "Include something that works.",
+            "Say how you used AI.",
           ],
         },
-        {
-          layout: "quote",
-          quote: "If you’re looking, keep making real work and keep it visible.",
-          attribution: "The Design Report 2026, Design Better",
-        },
 
-        /* ========== 03 HOW RECRUITING WORKS ========== */
-        { layout: "section", text: "How recruiting works", num: "03" },
+        /* ========== 02 HOW RECRUITING WORKS ========== */
+        { layout: "section", text: "How recruiting works", num: "02" },
         {
           layout: "points",
           heading: "The steps",
           points: [
-            "You apply: resume and a portfolio link.",
+            "You apply.",
             "Someone looks at your portfolio.",
-            "A recruiter calls you.",
-            "Portfolio review: you present one or two projects.",
-            "A design exercise: whiteboard, app critique, or take-home.",
-            "Conversations with the team.",
-            "An offer.",
+            "Recruiter call.",
+            "Portfolio review.",
+            "Design exercise.",
+            "Team conversations.",
+            "Offer.",
           ],
-        },
-        {
-          layout: "statement",
-          text: "Your portfolio decides whether steps 3 to 7 happen.",
-        },
-        /* Megan Chan, NN/g, quoting Hang Xu. Also on the Week 6 deck. */
-        {
-          layout: "quote",
-          quote: "Oftentimes, you’re being evaluated by a recruiter who’s never done design before",
-          attribution: "Hang Xu, design recruiter, on the NN/g UX Podcast",
         },
         /* A rough pattern, not a rule. Julia: correct from experience. */
         {
           layout: "points",
           heading: "When",
           points: [
-            "Summer internships at large companies: many open August to October.",
-            "Some open later, into winter.",
-            "Startups hire closer to the start date, often in spring.",
-            "Dates are different at every company. Check the careers page.",
+            "Large companies: many open August to October.",
+            "Startups: closer to the start date.",
+            "Check each careers page.",
           ],
         },
         {
           layout: "columns",
           heading: "Where the roles are",
           items: [
-            { label: "Large companies", body: "A set program.", list: ["Opens early", "Many applicants", "Several interview rounds"] },
-            { label: "Startups", body: "No program.", list: ["Hires late", "Often found through people", "You do more kinds of work"] },
-            { label: "Agencies and studios", body: "Client work.", list: ["Many short projects", "Visual craft matters a lot"] },
-            { label: "On campus", body: "Clubs, labs, student startups.", list: ["Easiest first project with real users"] },
+            { label: "Large companies", list: ["Opens early", "Several interview rounds"] },
+            { label: "Startups", list: ["Hires late", "Often found through people"] },
+            { label: "Agencies and studios", list: ["Client work", "Many short projects"] },
+            { label: "On campus", list: ["Clubs, labs, student startups"] },
           ],
         },
-        {
-          layout: "statement",
-          text: "Apply to all four kinds.",
-        },
 
-        /* ========== 04 THE PORTFOLIO SITE ========== */
-        { layout: "section", text: "The portfolio site", num: "04" },
-        {
-          layout: "statement",
-          text: "A portfolio is the site that holds your case studies.",
-        },
+        /* ========== 03 THE PORTFOLIO ========== */
+        { layout: "section", text: "The portfolio", num: "03" },
         {
           layout: "points",
           heading: "Four parts",
           points: [
-            "Home: who you are, and your projects.",
-            "Two or three case studies.",
-            "About: you as a person, and how to reach you.",
-            "Resume: a PDF, one click away.",
+            "Home",
+            "Two or three case studies",
+            "About",
+            "Resume",
           ],
         },
-        /* Cornell Career Network, "Design Interviews | Portfolio Review". */
         {
           layout: "quote",
           quote: "Going deep into just a few projects is better than having many shallow ones",
           attribution: "Cornell Career Network",
         },
-        {
-          layout: "statement",
-          text: "Two or three projects.",
-          sub: "Cornell: “2-3 big projects in the industry that you’re looking to join but definitely have some variety”",
-        },
-        /* The 3-second scan is Julia's figure, from her own experience.
-           It is not from a source, so it carries no attribution. */
+        /* The 3-second scan is Julia's figure, from her own experience. */
         {
           layout: "statement",
           text: "The 3-second scan.",
-          sub: "Someone opens your portfolio and decides in about three seconds whether to keep looking.",
+          sub: "Someone decides in about three seconds whether to keep looking.",
         },
         {
           layout: "points",
           heading: "In 3 seconds, they should know",
           points: [
             "Who you are.",
-            "What kind of designer you are.",
             "What you are looking for.",
-            "That the work is good. Lead with one strong picture.",
-          ],
-        },
-        {
-          layout: "points",
-          heading: "The first screen",
-          points: [
-            "Your name.",
-            "One sentence: what you do and what you are looking for.",
-            "Your projects, visible without clicking.",
-            "For each project: a picture, a title, and one line on what it is.",
+            "That the work is good.",
           ],
         },
         {
           layout: "statement",
           text: "“Third-year at Berkeley studying cognitive science. Looking for a product design internship for summer 2027.”",
-          sub: "An example of the one sentence.",
-        },
-        {
-          layout: "points",
-          heading: "About",
-          points: [
-            "A photo, or something else that is yours.",
-            "Where you study and what you are interested in.",
-            "What you do outside design.",
-            "Your email and LinkedIn.",
-          ],
+          sub: "An example first line.",
         },
         {
           layout: "columns",
           heading: "Ways to build it",
           items: [
-            { label: "A site builder", body: "Framer, Webflow, Squarespace.", list: ["Fastest", "Templates look alike"] },
-            { label: "Code, with AI", body: "The class skills, Claude Code, GitHub Pages.", list: ["Free", "Looks like yours", "You did this in Project 1"] },
-            { label: "A PDF or slides", body: "Fine for a first application.", list: ["Some interviews ask for slides anyway"] },
+            { label: "A site builder", list: ["Framer, Webflow, Squarespace", "Fastest"] },
+            { label: "Code, with AI", list: ["Claude Code, GitHub Pages", "Free"] },
+            { label: "A PDF or slides", list: ["Fine for a first application"] },
           ],
         },
-        {
-          layout: "statement",
-          text: "Write the case studies first.",
-          sub: "Then design the site around them.",
-        },
-
-        /* ========== 05 WHAT GOES IN IT ========== */
-        { layout: "section", text: "What goes in it", num: "05" },
         {
           layout: "points",
           heading: "From this class",
           points: [
-            "Project 1: your case study page is already written. Move it to your own site.",
-            "Say which parts were yours. It was group work.",
-            "Project 2: a real client and a team. Rare for a first portfolio.",
-            "You signed an NDA for Project 2. Ask Julia what you can show before it goes online.",
-          ],
-        },
-        {
-          layout: "points",
-          heading: "Where a third project comes from",
-          points: [
-            "A club, a lab, or a student startup that needs a designer.",
-            "A hackathon.",
-            "A problem of your own, with real people you tested it on.",
-            "A class project, with more research added.",
+            "Project 1: move your case study to your own site.",
+            "Say which parts were yours.",
+            "Project 2: you signed an NDA. Ask Julia what you can show.",
           ],
         },
         {
@@ -5858,200 +5747,125 @@ const COURSE = {
           points: [
             "Name the tools.",
             "Say what AI made, and what you changed.",
-            "Say which decisions were yours, and why.",
+            "Say which decisions were yours.",
           ],
-        },
-        /* Rachel Krause, NN/g. */
-        {
-          layout: "quote",
-          quote: "Quality over quantity is the best rule to follow when putting together your portfolio.",
-          attribution: "Rachel Krause, Nielsen Norman Group",
         },
         {
           layout: "points",
           heading: "Leave out",
           points: [
-            "Anything you can't explain the reasons for.",
-            "Screens with no explanation.",
-            "Old work that is weaker than your new work.",
-            "A list of every tool you have opened.",
-            "Skill bars and percentages.",
+            "Work you can't explain.",
+            "Old, weaker work.",
+            "Skill bars.",
           ],
         },
 
-        /* ========== 06 RESUME AND APPLYING ========== */
-        { layout: "section", text: "Resume and applying", num: "06" },
+        /* ========== 04 RESUME AND APPLYING ========== */
+        { layout: "section", text: "Resume and applying", num: "04" },
+        /* Text editor: Hang Xu, in Megan Chan's NN/g article. */
         {
           layout: "points",
           heading: "The resume",
           points: [
             "One page.",
             "Portfolio link at the top.",
-            "Each line: what you did, and what came of it.",
-            "A plain layout is fine.",
+            "What you did, and what came of it.",
+            "Written in a text editor like Google Docs.",
           ],
-        },
-        /* Megan Chan, NN/g: Hang Xu says the ATS does not decide who gets
-           an interview, and to write the resume in a text editor, not
-           Figma. */
-        {
-          layout: "statement",
-          text: "Write your resume in a text editor like Google Docs.",
-          sub: "Hang Xu: “A legible resume means you save time each time you apply to a job.”",
-        },
-        {
-          layout: "statement",
-          text: "“Interviewed 6 students and designed a shared-list feature for Reminders. Tested it with 5 people and changed the flow twice.”",
-          sub: "An example of one line: what you did, and what came of it.",
         },
         {
           layout: "points",
           heading: "Applying",
           points: [
-            "Keep a list: company, role, date, who you know there, status.",
-            "Ask for referrals from people who have seen your work.",
-            "Talk to designers one or two years ahead of you. Ask how they got in.",
+            "Keep a list.",
+            "Ask for referrals.",
+            "Talk to designers a year or two ahead of you.",
             "No reply is common. Keep applying.",
           ],
         },
 
-        /* ========== 07 INTERVIEWS ========== */
-        { layout: "section", text: "Interviews", num: "07" },
+        /* ========== 05 INTERVIEWS ========== */
+        { layout: "section", text: "Interviews", num: "05" },
         {
           layout: "columns",
           heading: "Four kinds",
           items: [
-            { label: "Portfolio review", body: "You present your portfolio.", list: ["One or two projects", "Sometimes as slides", "Then questions"] },
-            { label: "Whiteboard challenge", body: "You solve a new problem, live.", list: ["30 to 60 minutes", "Out loud"] },
-            { label: "App critique", body: "You talk through an app you know.", list: ["What works", "What you would change, and why"] },
-            { label: "Conversation", body: "How you work with people.", list: ["Stories from your projects"] },
+            { label: "Portfolio review", body: "You present your work." },
+            { label: "Whiteboard challenge", body: "You solve a new problem, live." },
+            { label: "App critique", body: "You talk through an app you know." },
+            { label: "Conversation", body: "How you work with people." },
           ],
         },
-        /* Take-homes: Hang Xu in Megan Chan's NN/g article, Jan 2026.
-           The AI round comes from career guides and job boards in 2026,
-           not from a strong source, and it varies by company: Julia,
-           check against what you have seen. */
+        /* Take-homes: Hang Xu, NN/g, Jan 2026. The AI round is from
+           career guides, not a strong source: Julia, check it. */
         {
           layout: "points",
           heading: "New in 2026",
           points: [
-            "Take-home exercises are back. Hang Xu: they “disappeared overnight” in 2021 and 2022, and returned as hiring slowed.",
-            "Some companies ask you to prototype with AI during the interview.",
-            "Expect the question: how did you use AI on this project?",
-            "Ask the recruiter which tools are allowed.",
+            "Take-home exercises are back.",
+            "Some companies ask you to prototype with AI.",
+            "Ask which tools are allowed.",
           ],
-        },
-        {
-          layout: "statement",
-          text: "We'll start with the one you can prepare for the most.",
         },
 
-        /* ========== 08 THE INTERVIEW PRESENTATION ========== */
-        /* Cornell Career Network, "Design Interviews | Portfolio Review":
-           outline your structure first, the project presentation flow,
-           and the tips. Wording is theirs where quoted. Julia's framing:
-           you present your portfolio itself to the interviewer, and in
-           some cases present it as slides. The time split, the advice on
-           presenting from the site and the slide advice are general
-           practice, not from a source. */
-        { layout: "section", text: "The interview presentation", num: "08" },
+        /* ========== 06 PRESENTING YOUR WORK ========== */
+        /* Julia's framing: you present your portfolio itself, and in
+           some cases slides. Order and questions from Cornell Career
+           Network, "Design Interviews | Portfolio Review". */
+        { layout: "section", text: "Presenting your work", num: "06" },
         {
           layout: "statement",
-          text: "You present your portfolio to your interviewer, live.",
-          sub: "One or two projects from your site, then questions.",
+          text: "You present your portfolio to your interviewer.",
+          sub: "Sometimes as slides. Ask which.",
         },
         {
           layout: "points",
-          heading: "When you present it",
-          points: [
-            "You are there to explain the work.",
-            "They hear it once, in order.",
-            "They can ask you anything.",
-          ],
-        },
-        {
-          layout: "two",
-          heading: "Two forms",
-          left: { label: "Your portfolio", body: "The usual one.\nYou open your site and walk through a case study.\nMost first interviews." },
-          right: { label: "Slides", body: "In some cases.\nThey ask for a deck.\nA longer slot, or a panel of several people." },
-        },
-        {
-          layout: "statement",
-          text: "Either way, you are telling the story of a project.",
-          sub: "Ask which form they expect.",
-        },
-        {
-          layout: "points",
-          heading: "Before you build it, ask the recruiter",
+          heading: "Ask the recruiter",
           points: [
             "How long do I have?",
-            "How many people will be there, and what do they do?",
-            "How many projects do you want to see?",
-            "Do I present from my portfolio, or do you want slides?",
-            "Is it in person or on a call?",
-          ],
-        },
-        {
-          layout: "points",
-          heading: "The order",
-          points: [
-            "You, in one minute.",
-            "What you are about to show, in a sentence or two.",
-            "Project one, in depth.",
-            "Project two, shorter.",
-            "What you learned.",
-            "Questions.",
+            "Who will be there?",
+            "Portfolio or slides?",
           ],
         },
         {
           layout: "points",
           heading: "One project, in order",
           points: [
-            "The user problem, and why it mattered.",
-            "Your role, and who else was on the team.",
-            "How you made decisions.",
-            "What didn't go to plan, and what you did about it.",
-            "What you made, running.",
-            "How you know it worked.",
+            "The problem.",
+            "Your role.",
+            "Your decisions.",
+            "What went wrong.",
+            "What you made.",
             "What you would do differently.",
           ],
-        },
-        {
-          layout: "quote",
-          quote: "Have a solid flow and clear process; don’t jump around the project timeline",
-          attribution: "Cornell Career Network",
         },
         {
           layout: "points",
           heading: "Presenting from your portfolio",
           points: [
-            "Open the case study before the call.",
-            "Scroll slowly. Stop on each picture and talk about it.",
-            "Talk about the work in your own words.",
-            "Skip what doesn't matter for this role. Say that you are skipping it.",
-            "Show the prototype as a video, in case the live one fails.",
-            "Leave about a third of the time for questions.",
+            "Open it before the call.",
+            "Scroll slowly.",
+            "Use your own words.",
+            "Leave a third of the time for questions.",
           ],
         },
         {
           layout: "points",
           heading: "If they ask for slides",
           points: [
-            "Build them from the case study. Same story, same order.",
-            "One idea on each slide.",
-            "Use big pictures and few words.",
-            "Mark what was yours on group work.",
+            "Same story, same order.",
+            "One idea per slide.",
+            "Big pictures, few words.",
           ],
         },
         {
           layout: "points",
           heading: "Be ready to answer",
           points: [
-            "Why did you choose this problem?",
-            "How did you validate your design decisions?",
+            "Why this problem?",
+            "How did you validate your decisions?",
             "What did your teammates rely on you for?",
-            "What didn't go to plan?",
-            "“What would you do differently if you had to do this project again?”",
+            "What would you do differently?",
           ],
         },
         {
@@ -6059,89 +5873,62 @@ const COURSE = {
           heading: "Practise",
           points: [
             "Out loud, with a timer.",
-            "Record yourself once and watch it.",
-            "Present to a friend who doesn't design. Ask what they understood.",
+            "To a friend who doesn't design.",
             "If it runs long, cut a section.",
-            "“Tell a story; know your portfolio”",
-          ],
-        },
-        {
-          layout: "points",
-          heading: "On the day",
-          points: [
-            "Have a PDF copy, in case the site or the wifi fails.",
-            "Test the screen share before the call.",
-            "Say the structure first, then follow it.",
-            "Stop for questions between projects.",
-            "If you don't know, say so, and say how you would find out.",
           ],
         },
 
-        /* ========== 09 THE OTHER INTERVIEWS ========== */
-        { layout: "section", text: "The other interviews", num: "09" },
-        /* Cornell's general process for the whiteboard challenge. */
+        /* ========== 07 THE OTHER INTERVIEWS ========== */
+        /* Cornell Career Network, "Design Interviews - Whiteboard
+           Challenge". */
+        { layout: "section", text: "The other interviews", num: "07" },
         {
           layout: "points",
           heading: "Whiteboard challenge",
           points: [
-            "The interviewer gives you a problem.",
+            "They give you a problem.",
             "You ask questions.",
-            "You brainstorm and sketch.",
-            "You sum up and present one solution.",
+            "You sketch.",
+            "You present one solution.",
           ],
         },
-        /* Cornell: "Journey to end results matter more than the final
-           product", "Vocalize your thought process". */
         {
           layout: "quote",
           quote: "You are being evaluated on your design thinking and problem solving so talk out loud",
           attribution: "Cornell Career Network",
         },
-        /* Left from Cornell's do's. Right from Cornell's don'ts and Dan
-           Shilov's common mistakes. */
-        {
-          layout: "two",
-          heading: "In the room",
-          left: { label: "Do", body: "Ask questions first.\nSay your assumptions.\nSketch.\nUse the interviewer's feedback." },
-          right: { label: "Don't", body: "Jump straight to a solution.\nSpend more than half the time on questions.\nWork in silence." },
-        },
         {
           layout: "points",
           heading: "App critique",
           points: [
-            "Who is it for, and what are they trying to do?",
-            "Walk through one task, screen by screen.",
-            "What works, and why?",
-            "What would you change, and what would it cost?",
+            "Who is it for?",
+            "Walk through one task.",
+            "What works?",
+            "What would you change?",
           ],
         },
         {
           layout: "points",
           heading: "Three stories to have ready",
           points: [
-            "A time you disagreed with a teammate.",
+            "A disagreement with a teammate.",
             "A time you were wrong.",
             "Something you are proud of.",
           ],
         },
-        {
-          layout: "statement",
-          text: "You have done all of these in this class.",
-          sub: "Critique, presenting to a client, working in a team, changing your mind after a test.",
-        },
 
         /* ========== 08 START TONIGHT ========== */
-        { layout: "section", text: "Start tonight", num: "10" },
+        { layout: "section", text: "Start tonight", num: "08" },
         {
           layout: "exercise",
           heading: "On your own",
-          prompt: "Write the one sentence for your first screen: who you are and what you are looking for. Then list the two or three projects that go under it.",
-          time: "10 min",
+          prompt: "Write the first line of your portfolio: who you are and what you are looking for.",
+          time: "5 min",
         },
         {
           layout: "exercise",
           heading: "In pairs",
-          prompt: "Present one of your projects to your partner in three minutes, in order: the problem, your role, one decision, what went wrong, what you made. Your partner asks: what would you do differently? Then switch.",
+          prompt: "Present one project to your partner in three minutes. Then switch.",
           time: "10 min",
         },
         {
@@ -6150,8 +5937,7 @@ const COURSE = {
           points: [
             "Put your site online with two projects.",
             "Show someone your first screen for three seconds. Ask what they remember.",
-            "Make the list of places to apply.",
-            "Practise one whiteboard challenge with a friend.",
+            "Make a list of places to apply.",
           ],
         },
         {

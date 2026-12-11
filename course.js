@@ -5632,7 +5632,6 @@ const COURSE = {
             "Two or three case studies",
             "About you",
             "Resume",
-            "How you used AI",
           ],
         },
         {

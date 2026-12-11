@@ -371,7 +371,9 @@ function renderScroll() {
      image actually paints on .wall--fixed::before, so this has to go through
      a custom property rather than an inline style on the element itself. */
   const wall = document.querySelector(".wall--fixed");
-  if (wall && w.background) wall.style.setProperty("--deck-bg", `url("${w.background}")`);
+  /* `background` is a picture path, or a CSS gradient used as it is. */
+  if (wall && w.background) wall.style.setProperty("--deck-bg",
+    /gradient\(/.test(w.background) ? w.background : `url("${w.background}")`);
 
   /* A slide can override the card's default colors with `bg`/`fg`, e.g. to
      demonstrate a bad color choice live rather than just describe it. Set as

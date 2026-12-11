@@ -5443,6 +5443,11 @@ const COURSE = {
       date: "Dec 10",
       title: "Recruiting and your portfolio",
       status: "published",
+      /* A plain look for the last week: a blue gradient like a macOS
+         default wallpaper (the same one the desktop wears, in
+         wallpaper.js), the system pointer, no shooting stars, no dust. */
+      background: "radial-gradient(90% 70% at 15% 110%, #9bd8ff 0%, transparent 60%), radial-gradient(80% 60% at 95% 85%, #5ea8ff 0%, transparent 60%), radial-gradient(100% 80% at 70% -10%, #0a3a9c 0%, transparent 65%), linear-gradient(165deg, #0b2a7a 0%, #1f6fe0 55%, #7cc4ff 100%)",
+      fx: { cursor: "auto", stars: false, trail: false },
       summary: "",
       agenda: [
         "Recruiting in 2026",

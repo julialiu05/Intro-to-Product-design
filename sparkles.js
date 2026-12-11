@@ -173,6 +173,7 @@
   }
 
   window.addEventListener("pointermove", function (e) {
+    if (FX.trail === false) return;   /* `fx: { trail: false }`: no dust */
     if (e.pointerType === "touch") return;
     if (last) {
       /* one speck every few pixels travelled, so a fast flick leaves a

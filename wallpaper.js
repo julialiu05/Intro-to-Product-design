@@ -34,11 +34,16 @@
      { src: "img/wall-10.jpg", ink: "light" },   bubbles and stars on a dark sky
      { src: "img/wall-11.jpg", ink: "light" },   hands of star confetti, blue gingham
      { src: "img/wall-12.jpg", ink: "light" },   flowers in sand, at night */
+/* wall-13 to wall-16 stay in img/ to bring back:
+     { src: "img/wall-16.jpg", ink: "light" },   pastel flower field under planets
+     { src: "img/wall-13.jpg", ink: "light" },   crescent moon, pastel clouds, glowing birds
+     { src: "img/wall-14.jpg", ink: "light" },   glitter night, a bunny, a cat and a bear afloat
+     { src: "img/wall-15.jpg", ink: "light" },   a girl on a golden magic circle of flowers */
+/* An entry can be a picture (`src`) or a CSS gradient (`css`). The one below
+   is a plain blue gradient in the manner of a macOS default wallpaper. The
+   same string is Week 9's deck `background` in course.js. */
 var WALLPAPERS = [
-  { src: "img/wall-16.jpg", ink: "light" },   /* pastel flower field under planets */
-  { src: "img/wall-13.jpg", ink: "light" },   /* crescent moon, pastel clouds, glowing birds */
-  { src: "img/wall-14.jpg", ink: "light" },   /* glitter night, a bunny, a cat and a bear afloat */
-  { src: "img/wall-15.jpg", ink: "light" },   /* a girl on a golden magic circle of flowers */
+  { css: "radial-gradient(90% 70% at 15% 110%, #9bd8ff 0%, transparent 60%), radial-gradient(80% 60% at 95% 85%, #5ea8ff 0%, transparent 60%), radial-gradient(100% 80% at 70% -10%, #0a3a9c 0%, transparent 65%), linear-gradient(165deg, #0b2a7a 0%, #1f6fe0 55%, #7cc4ff 100%)", ink: "light" },
 ];
 
 var WALL_EVERY = 30000;   /* ms between changes */
@@ -63,7 +68,7 @@ var WALL_EVERY = 30000;   /* ms between changes */
   };
 
   var root = document.documentElement.style;
-  var css = function (w) { return 'url("' + w.src + '")'; };
+  var css = function (w) { return w.css || 'url("' + w.src + '")'; };
   var at = 0;   /* always the first entry in WALLPAPERS on load, then rotates */
   var layer = "a";
 
@@ -82,7 +87,7 @@ var WALL_EVERY = 30000;   /* ms between changes */
 
   /* Hold every file in cache before it is ever faded to, so a crossfade never
      catches an image mid-download and flashes the gradient underneath. */
-  WALLPAPERS.forEach(function (w) { new Image().src = w.src; });
+  WALLPAPERS.forEach(function (w) { if (w.src) new Image().src = w.src; });
 
   setInterval(function () {
     if (document.hidden) return;          /* no point animating an unseen tab */
